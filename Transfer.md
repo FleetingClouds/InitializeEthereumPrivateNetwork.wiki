@@ -30,3 +30,6 @@
     for ( var ii = 0  ;  ii < 10 ; ii++ ) {
       movingAverage (queue, 15)
     }
+
+
+[3, 2, 1].reduce(function(pv, cv, ci, q) { var v = ci + ii; console.log(" v : " + v); return cv; });
