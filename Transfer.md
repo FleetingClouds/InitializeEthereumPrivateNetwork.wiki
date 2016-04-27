@@ -32,4 +32,5 @@
     }
 
 
-[3, 2, 1].reduce(function(pv, cv, ci, q) { var v = ci + ii; console.log(" v : " + v); return cv; });
+    var ii = 33;
+    [3, 2, 1].reduce(function(pv, cv, ci, q) { var v = ci + ii; console.log(" v : " + v); return cv; });
